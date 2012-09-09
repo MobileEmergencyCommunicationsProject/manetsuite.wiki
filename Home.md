@@ -1,1 +1,3 @@
 Welcome to the manetsuite wiki!
+
+This is a collection of free, open source applications for group communications using mobile phones. Phones work together over WIFI to build a network off the public infastructure. These applications are intended for use in a public emergency, such as an earth quake or a mud slide, by citizen first responders. With them, people can share files, audio, and video over WIFI.
