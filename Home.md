@@ -40,4 +40,5 @@ Our tasks include:
 1. Determine how to assign unique IP addresses in the MANET
 1. Create compelling applications that use the MANET
     * Video streaming and playing over MANET
-    * Audio streaming and playing over MANET 
+    * Audio streaming and playing over MANET
+    * Multicast [Dropbox](https://www.dropbox.com/) clone
