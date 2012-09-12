@@ -1,7 +1,5 @@
 Welcome to the manetsuite wiki!
 
-NEWS: **We lost our colocation site on September 9, 2012.**  We will be moving the wikis and the git repositories to GitHub over the next few days.
-
 The MANET Suite is a collection of free, open source applications for creating and using Mobile Ad Hoc Networks on smart phones. Phones work together over WIFI to build a network off the public infastructure. These applications are intended for use in a public emergency, such as an earth quake or a mud slide, by citizen first responders. With them, people can share files, audio, and video over WIFI.
 
 Other projects (citation needed) use modified commodity WIFI routers to create a mesh network backbone over which unmodified WIFI devices can communicate. What happens when there aren't any such routers? The purpose of the MANET Suite is to create MANETs wherever there are smart phones. These could be very useful after an emergency or at big, public gatherings to disseminate information about the situation.
