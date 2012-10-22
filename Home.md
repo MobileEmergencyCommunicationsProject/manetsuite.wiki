@@ -11,7 +11,9 @@ Our tasks include:
 1. Port NRL SMF to various phones
     * Nokia N900 (Maemo 5/Freemantle with Power Kernel)
         * Initial port complete
-        * There is an issue with iptables: NFQUEUE isn't supported. This means that it isn't possible to intercept and resequence locally generated, outbound IP multicast packets. 
+        * There is an issue with iptables: NFQUEUE isn't supported. This means that it isn't possible to intercept and resequence locally generated, outbound IP multicast packets.
+    * Nokia N9 (Meego/Harmattan)
+        * Initial port complete 
     * Android
         * Issue: packet filtering requires rooting Android 
     * iPhone (iOS)
@@ -19,6 +21,9 @@ Our tasks include:
 1. Port NRL OLSR to various phones
     * Nokia N900 (Maemo 5/Freemantle with Power Kernel)
         * Initial port complete 
+    * Nokia N9 (Meego/Harmattan)
+        * Initial port complete 
+        * GUI prototype complete
     * Android
     * iPhone (iOS) 
 1. Port NRL NHDP to various phones
@@ -28,10 +33,16 @@ Our tasks include:
 1. Port NORM to various phones
     * Nokia N900 (Maemo 5/Freemantle with Power Kernel)
         * Initial port complete 
+        * Qt-compatible transport working!
+    * Nokia N9 (Meego/Harmattan)
+        * Initial port complete 
+        * Qt-compatible transport working!
     * Android
     * iPhone (iOS) 
 1. Port MGEN to various phones
     * Nokia N900 (Maemo 5/Freemantle with Power Kernel)
+        * Initial port complete 
+    * Nokia N9 (Meego/Harmattan)
         * Initial port complete 
     * Android
     * iPhone (iOS) 
@@ -40,3 +51,6 @@ Our tasks include:
     * Video streaming and playing over MANET
     * Audio streaming and playing over MANET
     * Multicast [Dropbox](https://www.dropbox.com/) clone
+        * Initial version for N9, N900, and Linux desktop working!
+            * The UI needs improvement.
+            * This version transmits each file only once.
