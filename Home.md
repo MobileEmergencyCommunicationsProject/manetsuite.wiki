@@ -9,43 +9,10 @@ This project begins with source code from  the [U. S. Naval Research Laboratory]
 Our tasks include:
 
 1. Port NRL SMF to various phones
-    * Nokia N900 (Maemo 5/Freemantle with Power Kernel)
-        * Initial port complete
-        * There is an issue with iptables: NFQUEUE isn't supported. This means that it isn't possible to intercept and resequence locally generated, outbound IP multicast packets.
-    * Nokia N9 (Meego/Harmattan)
-        * Initial port complete 
-    * Android
-        * Issue: packet filtering requires rooting Android 
-    * iPhone (iOS)
-        * Issue: packet filtering requires jailbreaking iOS 
 1. Port NRL OLSR to various phones
-    * Nokia N900 (Maemo 5/Freemantle with Power Kernel)
-        * Initial port complete 
-    * Nokia N9 (Meego/Harmattan)
-        * Initial port complete 
-        * GUI prototype complete
-    * Android
-    * iPhone (iOS) 
 1. Port NRL NHDP to various phones
-    * Nokia N900 (Maemo 5/Freemantle with Power Kernel)
-    * Android
-    * iPhone (iOS) 
 1. Port NORM to various phones
-    * Nokia N900 (Maemo 5/Freemantle with Power Kernel)
-        * Initial port complete 
-        * Qt-compatible transport working!
-    * Nokia N9 (Meego/Harmattan)
-        * Initial port complete 
-        * Qt-compatible transport working!
-    * Android
-    * iPhone (iOS) 
 1. Port MGEN to various phones
-    * Nokia N900 (Maemo 5/Freemantle with Power Kernel)
-        * Initial port complete 
-    * Nokia N9 (Meego/Harmattan)
-        * Initial port complete 
-    * Android
-    * iPhone (iOS) 
 1. Determine how to assign unique IP addresses in the MANET
 1. Create compelling applications that use the MANET
     * Video streaming and playing over MANET
@@ -54,3 +21,4 @@ Our tasks include:
         * Initial version for N9, N900, and Linux desktop working!
             * The UI needs improvement.
             * This version transmits each file only once.
+
