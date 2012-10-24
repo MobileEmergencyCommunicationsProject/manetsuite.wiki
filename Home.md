@@ -9,15 +9,15 @@ This project begins with source code from  the [U. S. Naval Research Laboratory]
 Our tasks include:
 
 1. Port [NRL SMF](./wiki/NRL-SMF-Status) to various phones
-1. Port [NRL OLSR](./NRL-OLSR-Status) to various phones
-1. Port [NRL NHDP](./NRL-NHDP-Status) to various phones
-1. Port [NORM](./NORM-Status) to various phones
-1. Port [MGEN](./MGEN-Status) to various phones
-1. Determine how to assign [unique IP addresses](./IP-Address-assignment) in the MANET
+1. Port [NRL OLSR](./wiki/NRL-OLSR-Status) to various phones
+1. Port [NRL NHDP](./wiki/NRL-NHDP-Status) to various phones
+1. Port [NORM](./wiki/NORM-Status) to various phones
+1. Port [MGEN](./wiki/MGEN-Status) to various phones
+1. Determine how to assign [unique IP addresses](./wiki/IP-Address-assignment) in the MANET
 1. Create compelling applications that use the MANET
     * Video streaming and playing over MANET
     * Audio streaming and playing over MANET
-    * [Multicast Dropbox](./Multicast-Dropbox-status) clone
+    * [Multicast Dropbox](./wiki/Multicast-Dropbox-status) clone
 
             * The UI needs improvement.
             * This version transmits each file only once.
