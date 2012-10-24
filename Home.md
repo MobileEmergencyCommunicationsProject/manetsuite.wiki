@@ -19,6 +19,4 @@ Our tasks include:
     * Audio streaming and playing over MANET
     * [Multicast Dropbox](./wiki/Multicast-Dropbox-status) clone
 
-            * The UI needs improvement.
-            * This version transmits each file only once.
-
+In the MANET Suite, the NRL products are implemented in C++.  The original contributions are implemented in a combination of C++ and [QML](http://qt-project.org/doc/qt-4.8/qtquick.html) using the [Qt framework](http://qt.digia.com/).  The Qt framework was chosen because it is massively cross-platform.  It runs on all of the popular mobile phones as well as all popular desktops and embedded systems. 
