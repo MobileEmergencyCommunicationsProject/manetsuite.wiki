@@ -13,7 +13,7 @@ The initial version for N9, N900, and Linux desktop is working!  It has issues b
 
 1. The UI needs improvement. 
     * Choosing files is both ugly and tedious.
-    * Using platform-specific QML will help.
+    * Using platform-specific [QML](http://qt-project.org/doc/qt-4.8/qtquick.html) will help.
     * Choosing more than one file at a time is the biggest problem  The generic QML list box does not support multiple selection.
 1. This version transmits each file only once.
     * Dropbox clients usually sync automatically.  This requires further study.
