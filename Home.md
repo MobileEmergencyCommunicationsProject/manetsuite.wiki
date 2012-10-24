@@ -9,7 +9,7 @@ This project begins with source code from  the [U. S. Naval Research Laboratory]
 Our tasks include:
 
 1. Port [NRL SMF](NRL-SMF-Status) to various phones
-1. Port [NRL OLSR](NRL-OLSR-Status) to various phones
+1. Port [NRL OLSR][NRL-OLSR-Status] to various phones
 1. Port [NRL NHDP](NRL-NHDP-Status) to various phones
 1. Port [NORM](NORM-Status) to various phones
 1. Port [MGEN](MGEN-Status) to various phones
