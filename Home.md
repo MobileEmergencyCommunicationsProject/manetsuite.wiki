@@ -21,4 +21,4 @@ Our tasks include:
 
 In the MANET Suite, the NRL products are implemented in C++.  The original contributions are implemented in a combination of C++ and [QML](http://qt-project.org/doc/qt-4.8/qtquick.html) using the [Qt framework](http://qt.digia.com/).  The Qt framework was chosen because it is massively cross-platform.  It runs on all of the popular mobile phones as well as all popular desktops and embedded systems.
 
-The MANET Suite has a [release plan](./wiki/ReleasePlan).
+The MANET Suite has a [release plan](./wiki/Release-Plan).
