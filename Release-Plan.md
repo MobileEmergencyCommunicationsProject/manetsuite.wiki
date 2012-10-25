@@ -1,4 +1,4 @@
-This page describes the planned releases of MANET Suite.
+This page describes the planned releases of MANET Suite. Please [contact us](https://github.com/MobileEmergencyCommunicationsProject) if you want to contribute.
 
 * Version 1.0: First useful release (Date: October 2012 _Estimated_)
     * Capabilities
