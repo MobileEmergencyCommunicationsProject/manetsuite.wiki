@@ -13,7 +13,7 @@ This page describes the planned releases of MANET Suite. Please [contact us](htt
         * NRL MGEN ported to Nokia N9 & N900 phones
         * GUI for interacting with nrlolsrd on Nokia N9
         * olsrguitest, an N9 test application for the N9 olsrd GUI
-        * mping, a visual test application for the NORM protoco, runs on Linux desktop, N9, and N900.
+        * mping, a visual test application for the NORM protocol, runs on Linux desktop, N9, and N900.
         * mcshare, a Dropbox replacement for MANETs. 
             * This version is a working prototype
         * QPipe, a Qt QIODevice that encapsulates the datagram (SOCK_DGRAM) type of UNIX domain socket (AF_UNIX)
