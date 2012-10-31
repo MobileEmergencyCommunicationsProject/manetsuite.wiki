@@ -1,6 +1,6 @@
 This page describes the planned releases of MANET Suite. Please [contact us](https://github.com/MobileEmergencyCommunicationsProject) if you want to contribute.
 
-* Version 1.0: First useful release (Date: October 2012 _Estimated_)
+* Release 1.0: First useful release (Date: October 31 2012, git tag: Release-1.0)
     * Capabilities
         * Phones and Linux devices can create a MANET using nrlolsrd and nrlsf
         * mping demonstrates reliable stream transport over IP multicast
@@ -18,7 +18,7 @@ This page describes the planned releases of MANET Suite. Please [contact us](htt
             * This version is a working prototype
         * QPipe, a Qt QIODevice that encapsulates the datagram (SOCK_DGRAM) type of UNIX domain socket (AF_UNIX)
 
-* Version 0.0: early development (Date: September 12, 2012)
+* Release 0.0: early development (Date: September 12, 2012, not tagged in git)
     * QtCreator project files for building NRL MANET applications for Nokia Linux phones
     * Limited documentation
     * Original code and all project files checked into GitHub
