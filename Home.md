@@ -8,19 +8,19 @@ This project begins with source code from  the [U. S. Naval Research Laboratory]
 
 Our tasks include:
 
-1. Port [NRL SMF](./wiki/NRL-SMF-Status) to various phones
-1. Port [NRL OLSR](./wiki/NRL-OLSR-Status) to various phones
-1. Port [NRL NHDP](./wiki/NRL-NHDP-Status) to various phones
-1. Port [NORM](./wiki/NORM-Status) to various phones
-1. Port [MGEN](./wiki/MGEN-Status) to various phones
-1. Determine how to assign [unique IP addresses](./wiki/IP-Address-assignment) in the MANET
+1. Port [[NRL SMF|NRL-SMF-Status]] to various phones
+1. Port [[NRL OLSR|NRL-OLSR-Status]] to various phones
+1. Port [[NRL NHDP|NRL-NHDP-Status]] to various phones
+1. Port [[NORM|NORM-Status]] to various phones
+1. Port [[MGEN|MGEN-Status]] to various phones
+1. Determine how to assign [[unique IP addresses|IP-Address-assignment]] in the MANET
 1. Create compelling applications that use the MANET
     * Video streaming and playing over MANET
     * Audio streaming and playing over MANET
-    * [Multicast Dropbox](./wiki/Multicast-Dropbox-status) clone
+    * [[Multicast Dropbox|Multicast-Dropbox-status]] clone
 
 In the MANET Suite, the NRL products are implemented in C++.  The original contributions are implemented in a combination of C++ and [QML](http://qt-project.org/doc/qt-4.8/qtquick.html) using the [Qt framework](http://qt.digia.com/).  The Qt framework was chosen because it is massively cross-platform.  It runs on all of the popular mobile phones as well as all popular desktops and embedded systems.
 
-The MANET Suite has a [release plan](./wiki/Release-Plan).
+The MANET Suite has a [[release plan|Release-Plan]].
 
 Please [contact us](https://github.com/MobileEmergencyCommunicationsProject) if you want to contribute.
